@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>新開地カツサンド|神戸・新開地 居酒屋 八喜為(見本C案)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* 色はPOPの実測値から:えんじ #8f0000 / 紙箱のマルーン #74243c / 木目 #6f3127〜#9c4b2a */
+:root{
+  --enji:#8f0000;
+  --enji-d:#6e0000;
+  --maroon:#74243c;
+  --koge:#2a1610;
+  --cha:#6f3127;
+  --cha-l:#9c4b2a;
+  --kinari:#f3eadb;
+  --kami:#fbf6ec;
+  --sumi:#1b0f0a;
+  --head:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;
+  --body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--sumi);background:var(--kinari);line-height:1.9;font-size:16px;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{margin:0 0 1em}
+
+/* POPの白フチ極太文字 */
+.fuchi{font-family:var(--head);font-weight:400;color:#000;
+  text-shadow:
+   3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,
+   2px 2px 0 #fff,-2px 2px 0 #fff,2px -2px 0 #fff,-2px -2px 0 #fff,
+   4px 1px 0 #fff,-4px 1px 0 #fff,1px 4px 0 #fff,1px -4px 0 #fff,
+   -1px 4px 0 #fff,-1px -4px 0 #fff,4px -1px 0 #fff,-4px -1px 0 #fff;}
+.fuchi-s{font-family:var(--head);color:#000;
+  text-shadow:2px 0 0 #fff,-2px 0 0 #fff,0 2px 0 #fff,0 -2px 0 #fff,1.5px 1.5px 0 #fff,-1.5px 1.5px 0 #fff,1.5px -1.5px 0 #fff,-1.5px -1.5px 0 #fff;}
+.tate{writing-mode:vertical-rl;text-orientation:upright}
+.tate-m{writing-mode:vertical-rl}
+
+/* 見本の帯 */
+.mihon-obi{background:var(--sumi);color:#e9dcc6;font-size:11px;line-height:1.6;padding:6px 14px;text-align:left}
+.chuki{display:inline-block;font-size:12px;line-height:1.6;color:#6a5a4c;border:1px dashed #b9a58c;padding:4px 8px;margin-top:8px;background:rgba(255,255,255,.4)}
+.chuki-d{color:#e4d3bb;border-color:#8b6a55;background:rgba(0,0,0,.15)}
+
+/* 羽目板(POPの木目を細い帯でだけ使う) */
+.mokume{height:14px;background:url(c_mokume.jpg) left center/auto 100% repeat-x var(--cha)}
+
+/* ヘッダー */
+.hd{background:var(--koge);color:var(--kami);display:flex;align-items:center;gap:12px;padding:8px 14px}
+.hd img{width:58px;border:1px solid #6b4a3c}
+.hd .yago{font-size:12px;line-height:1.5;letter-spacing:.06em}
+.hd .yago b{display:block;font-family:var(--head);font-weight:400;font-size:17px;letter-spacing:.12em}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* ===== 1 最初の画面 ===== */
+.fv{background:var(--cha);background:linear-gradient(var(--cha),var(--cha));padding:0 0 26px;position:relative}
+.fv-title{background:url(c_mokume.jpg) center/cover var(--cha-l);padding:16px 10px 14px;text-align:center}
+.fv-title h1{margin:0;font-size:clamp(34px,10.4vw,76px);line-height:1.15;letter-spacing:.02em;transform:rotate(-1.5deg)}
+.fv-title h1 small{display:block;font-family:var(--body);font-weight:900;font-size:13px;letter-spacing:.12em;color:#fff;text-shadow:none;transform:none;margin-bottom:4px}
+.fv-title .sub{display:inline-block;background:var(--koge);color:#fff;font-family:var(--body);font-weight:700;font-size:13px;letter-spacing:.1em;padding:2px 10px;margin-bottom:6px}
+.fv-ita{background:var(--enji);margin:0 10px;border:2px solid #fff;outline:6px solid var(--enji);position:relative;margin-top:14px;padding:22px 12px 22px}
+.fv-grid{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start}
+.waku{background:#fff;padding:8px;box-shadow:3px 4px 0 rgba(0,0,0,.35)}
+.waku.l{transform:rotate(-2.2deg)}
+.waku.r{transform:rotate(1.8deg)}
+.fv-copy{font-size:clamp(24px,6.9vw,56px);line-height:1.3;margin:0;letter-spacing:.02em;white-space:nowrap}
+.fv-copy span{display:block}
+.fv-copy span:nth-child(2){padding-top:2.4em}
+.fv-copy span:first-child{margin-left:.25em}
+.fv-side{grid-column:1/-1}
+.fv-fuda{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:flex-start}
+.fuda{background:var(--kami);color:var(--sumi);border:2px solid var(--sumi);padding:8px 12px;font-weight:900;line-height:1.35;box-shadow:3px 3px 0 var(--sumi)}
+.fuda.kuro{background:var(--sumi);color:#fff;border-color:var(--sumi);box-shadow:3px 3px 0 rgba(255,255,255,.35)}
+.fuda .yen{font-family:var(--head);font-weight:400;font-size:28px;letter-spacing:.02em}
+.fuda small{font-size:12px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;text-decoration:none;font-weight:900;letter-spacing:.08em;line-height:1.3;
+  background:var(--kami);color:var(--enji);border:3px solid var(--sumi);padding:14px 22px;box-shadow:4px 4px 0 var(--sumi);transition:transform .15s,box-shadow .15s}
+.btn::after{content:"";width:.5em;height:.5em;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(-45deg)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--sumi)}
+.btn.aka{background:var(--enji);color:#fff}
+.fv .btn{margin-top:22px;width:100%;font-size:18px}
+.fv-kata{color:#f3e3cc;font-size:13px;font-weight:700;letter-spacing:.08em;margin:16px 12px 0}
+.fv-kata b{font-family:var(--head);font-weight:400;color:#fff;font-size:16px}
+
+/* 見出しの共通 */
+.sec{padding:56px 0}
+.midashi{font-family:var(--head);font-weight:400;font-size:clamp(25px,6.6vw,40px);line-height:1.45;margin:0 0 22px;letter-spacing:.02em}
+.midashi .ln{display:inline-block}
+.kei{border-left:6px solid var(--enji);padding-left:14px}
+
+/* ===== 2 導入 ===== */
+.dounyu{background:var(--kami);position:relative}
+.dounyu .wrap{display:grid;gap:26px}
+.dounyu .honbun{font-size:17px;line-height:2.1}
+.dounyu figure{margin:0;justify-self:end;width:78%}
+.cap{font-size:12px;color:#6a5a4c;margin-top:8px;text-align:right}
+
+/* ===== 3 こだわり ===== */
+.kodawari{background:var(--koge);color:var(--kinari);
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 46px)}
+.kodawari .midashi-ue{color:#fff}
+.kd-list{list-style:none;margin:0;padding:0}
+.kd{display:grid;gap:18px;padding:34px 0;border-top:1px solid rgba(243,234,219,.25)}
+.kd:first-child{border-top:none;padding-top:8px}
+.kd-no{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.kd-no .ban{background:var(--enji);color:#fff;font-family:var(--head);width:56px;height:56px;display:grid;place-items:center;border:2px solid #fff;font-size:28px;line-height:1}
+.kd-no .na{font-weight:900;letter-spacing:.2em;font-size:15px;color:#e9c9a8}
+.kd h3 .ln,.midashi .ln{display:inline-block}
+.kd h3{font-family:var(--body);font-weight:900;font-size:clamp(22px,6vw,32px);letter-spacing:.04em;line-height:1.5;margin:6px 0 14px;color:#fff}
+.kd p{color:#efe3d0}
+.kd figure{margin:0;width:88%}
+.kd:nth-child(even) figure{justify-self:end}
+
+/* ===== 4 食べ方 ===== */
+.tabekata{background:var(--enji);color:#fff;position:relative}
+.tabekata .midashi{color:#000}
+.tanzaku-list{list-style:none;padding:0;margin:8px 0 0;display:flex;justify-content:center;gap:14px;flex-direction:row-reverse}
+.tanzaku{background:var(--kami);color:var(--sumi);width:30%;max-width:120px;padding:14px 0 20px;display:flex;flex-direction:column;align-items:center;border:2px solid var(--sumi);box-shadow:4px 4px 0 rgba(0,0,0,.35);position:relative}
+.tanzaku::before{content:"";position:absolute;top:-12px;left:50%;width:2px;height:12px;background:#fff}
+.tanzaku:nth-child(1){transform:rotate(1.5deg)}
+.tanzaku:nth-child(2){transform:rotate(-1deg);margin-top:18px}
+.tanzaku:nth-child(3){transform:rotate(1.2deg);margin-top:36px}
+.tanzaku .no{font-family:var(--head);background:var(--sumi);color:#fff;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;line-height:1;margin-bottom:12px}
+.tanzaku .t{font-weight:900;font-size:17px;letter-spacing:.08em;line-height:1.5;white-space:nowrap}
+.soegaki{margin:34px 0 0;font-weight:900;font-size:17px;text-align:center;color:#fff;letter-spacing:.08em}
+
+/* ===== 5 箱 ===== */
+.hako{background:var(--kami)}
+.hako .wrap{display:grid;gap:26px}
+.hako .midashi .maroon{color:var(--maroon)}
+.hako figure{margin:0 auto;width:74%}
+.irofuda{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:13px;font-weight:700;color:#5a4636}
+.irofuda i{display:block;width:44px;height:22px;background:var(--maroon);border:2px solid var(--sumi)}
+
+/* ===== 6 品書き(早見表) ===== */
+.shinagaki{background:var(--cha);color:#fff;
+  background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.12) 0 1px,transparent 1px 64px)}
+.shinagaki .midashi{text-align:left}
+.shinagaki .soe{font-weight:700;margin:-8px 0 24px;color:#f6e6cf}
+.kamoi{height:12px;background:var(--koge);border-bottom:2px solid #000;margin:0 -6px}
+.fuda-list{list-style:none;margin:0;padding:0 0 0;display:grid;gap:14px}
+.mfuda{background:var(--kami);color:var(--sumi);display:grid;grid-template-columns:58px 1fr;border:2px solid var(--sumi);position:relative;box-shadow:3px 4px 0 rgba(0,0,0,.4)}
+.mfuda .na{background:var(--enji);color:#fff;font-family:var(--head);font-size:24px;letter-spacing:.1em;display:flex;align-items:center;justify-content:center;padding:12px 0;border-right:2px solid var(--sumi)}
+.mfuda .na.long{font-family:var(--body);font-weight:900;font-size:15px;letter-spacing:0;line-height:1.35;text-align:center;flex-direction:column}
+.mfuda .na.long span{display:block}
+.mfuda .naka{padding:12px 14px 14px}
+.mfuda .ne{font-family:var(--head);font-size:32px;line-height:1.1;letter-spacing:.02em}
+.mfuda .ne small{font-family:var(--body);font-weight:900;font-size:15px;margin-left:2px}
+.mfuda .atari{font-size:13px;font-weight:700;color:#5a4636;margin-top:4px}
+.mfuda .btn{margin-top:12px;width:100%;font-size:15px;padding:11px 14px;box-shadow:3px 3px 0 var(--sumi);border-width:2px}
+.mfuda.osusume{outline:4px solid #fff;outline-offset:-1px}
+.hanko{position:absolute;top:-14px;right:10px;width:84px;height:84px;border:3px solid var(--enji);border-radius:50%;color:var(--enji);background:rgba(251,246,236,.92);display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;line-height:1.25;transform:rotate(-12deg);box-shadow:inset 0 0 0 2px var(--kami),inset 0 0 0 3px var(--enji)}
+.hoka{margin:24px 0 0;font-size:14px;font-weight:700}
+.hoka a{color:#fff;text-underline-offset:3px}
+.shinagaki .oo{margin-top:24px;text-align:center}
+.shinagaki .oo .btn{width:100%;max-width:520px;font-size:16px;letter-spacing:.03em;padding:14px 12px}
+
+/* ===== 7 つくり手 ===== */
+.tsukurite{background:var(--kinari)}
+.tsukurite .honbun{font-size:16px}
+.mise-list{display:grid;gap:30px;margin-top:30px}
+.mise{margin:0;position:relative}
+.mise .waku{position:relative}
+.mise .label{position:absolute;top:-10px;left:-6px;background:var(--enji);color:#fff;font-weight:900;font-size:14px;padding:4px 10px;border:2px solid #fff;letter-spacing:.06em;z-index:1}
+.mise figcaption{font-size:14px;line-height:1.7;margin-top:14px}
+.mise figcaption b{display:block;font-size:15px}
+
+/* ===== 8 よくあるご質問 ===== */
+.faq{background:var(--kami)}
+.faq dl{margin:0;border-top:2px solid var(--sumi)}
+.faq .qa{border-bottom:1px solid #c9b79f;padding:16px 0}
+.faq dt,.faq dd{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;margin:0}
+.faq dt{font-weight:900;font-size:16px}
+.faq dd{margin-top:8px;font-size:15px}
+.faq .q,.faq .a{width:30px;height:30px;display:grid;place-items:center;font-family:var(--body);font-weight:900;font-size:17px;line-height:1}
+.faq .q{background:var(--enji);color:#fff}
+.faq .a{border:2px solid var(--enji);color:var(--enji)}
+
+/* ===== 9 締め ===== */
+.shime{background:var(--enji);text-align:center;padding:0 0 52px}
+.shime .mokume{height:22px}
+.shime .in{border:2px solid #fff;margin:22px 12px 0;padding:34px 14px}
+.shime h2{font-size:clamp(28px,8vw,56px);line-height:1.4;margin:0 0 26px}
+.shime .btn{width:100%;max-width:520px;font-size:16px;letter-spacing:.03em;padding:14px 12px}
+.ft{background:var(--koge);color:#e8d9c3;padding:30px 18px 110px;text-align:center;font-size:13px}
+.ft img{width:76px;margin:0 auto 10px;border:1px solid #6b4a3c}
+.ft b{font-size:15px;letter-spacing:.1em;display:block;margin-bottom:6px;color:#fff}
+
+/* スマホの固定注文帯 */
+.kotei{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--koge);border-top:3px solid var(--enji);display:flex;align-items:center;gap:10px;padding:9px 12px calc(9px + env(safe-area-inset-bottom))}
+.kotei .k{flex:1;color:#fff;font-weight:900;font-size:13px;line-height:1.35}
+.kotei .k b{font-family:var(--head);font-weight:400;font-size:19px;letter-spacing:.02em}
+.kotei a{background:var(--enji);color:#fff;text-decoration:none;font-weight:900;font-size:16px;padding:11px 20px;border:2px solid #fff;letter-spacing:.1em;white-space:nowrap}
+
+/* 動き(なくても全部読める) */
+@media (prefers-reduced-motion:no-preference){
+  .fv-title h1{animation:pon .6s ease-out both}
+  .fv .waku.l{animation:oku .7s .15s ease-out both}
+  @keyframes pon{from{transform:rotate(-1.5deg) scale(.94);opacity:.3}to{transform:rotate(-1.5deg) scale(1);opacity:1}}
+  @keyframes oku{from{transform:rotate(-6deg) translateY(10px)}to{transform:rotate(-2.2deg)}}
+}
+
+/* ===== PC ===== */
+@media (min-width:768px){
+  .ft{padding-bottom:34px}
+  .kotei{display:none}
+  .mihon-obi{text-align:center}
+  .hd{padding:10px max(24px,calc((100% - 1080px)/2))}
+  .hd img{width:70px}
+  .fv-title{padding:24px 10px 20px}
+  .fv-ita{max-width:1080px;margin:22px auto 0;padding:40px 44px}
+  .fv-ita{padding:36px 40px}
+  .fv-grid{grid-template-columns:470px auto 1fr;gap:40px;align-items:center}
+  .fv-copy{font-size:46px}
+  .fv-side{grid-column:auto}
+  .fv-fuda{flex-direction:column;gap:14px;margin-top:0}
+  .fuda .yen{font-size:32px}
+  .fv .btn{width:100%;margin-top:26px}
+  .fv-kata{max-width:1080px;margin:18px auto 0;padding:0 4px}
+  .sec{padding:88px 0}
+  .dounyu .wrap{grid-template-columns:1.15fr .85fr;align-items:center;gap:56px}
+  .dounyu figure{width:100%}
+  .kd{grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:52px 0}
+  .kd:nth-child(even) .txt{order:2}
+  .kd figure{width:100%}
+  .tanzaku-list{gap:36px}
+  .tanzaku{width:130px}
+  .tanzaku .t{font-size:22px}
+  .hako .wrap{grid-template-columns:.9fr 1.1fr;align-items:center;gap:60px}
+  .hako figure{width:100%;max-width:380px;justify-self:center}
+  .fuda-list{grid-template-columns:repeat(5,1fr);gap:16px;align-items:start}
+  .mfuda{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .mfuda .na{border-right:none;border-bottom:2px solid var(--sumi);padding:10px 4px;min-height:74px}
+  .mfuda .na.long{font-size:16px;flex-direction:row;flex-wrap:wrap;align-content:center}
+  .mfuda .na.long span{display:inline}
+  .mfuda .na.long span:nth-child(3)::after{content:"";display:block}
+  .mfuda .naka{text-align:center;padding:16px 10px}
+  .mfuda .ne{font-size:30px}
+  .mfuda .btn{font-size:14px;padding:10px 6px}
+  .mfuda:nth-child(odd){margin-top:14px}
+  .mfuda.osusume{margin-top:30px}
+  .hanko{top:-40px;right:-10px}
+  .hoka{text-align:center}
+  .mise-list{grid-template-columns:1fr 1fr;gap:48px}
+  .faq dl{max-width:820px}
+  .shime .in{max-width:1080px;margin:30px auto 0;padding:56px 20px}
+}
+</style>
+</head>
+<body>
+
+<div class="mihon-obi">ご提案用の見本ページです。写真は八喜為さまの公式サイト・BASEショップ・店頭POPと、高尾牧場さまの公式サイトに掲載中のものです。</div>
+
+<header class="hd">
+  <img src="c_logo.jpg" alt="八喜為" width="348" height="274">
+  <div class="yago">神戸・新開地 居酒屋<b>八喜為(はきだめ)</b></div>
+</header>
+
+<!-- 1 最初の画面 -->
+<section class="fv" id="top">
+  <div class="fv-title">
+    <h1 class="fuchi">新開地カツサンド</h1>
+  </div>
+  <div class="fv-ita">
+    <div class="fv-grid">
+      <div class="waku l"><img src="c_katsu_main.jpg" alt="新開地カツサンドの断面と、マルーン色の紙箱" width="914" height="924"></div>
+      <p class="fv-copy fuchi tate"><span>串かつ屋のソースが、</span><span>カツの芯まで。</span></p>
+      <div class="fv-side">
+        <div class="fv-fuda">
+          <div class="fuda kuro">冷凍でお届け</div>
+          <div class="fuda">送料込み<br><span class="yen">1食 1,980円</span><small>(税込)から</small></div>
+        </div>
+        <a class="btn aka" href="#sets">ご注文はこちら</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="mokume" aria-hidden="true"></div>
+
+<!-- 2 導入 -->
+<section class="sec dounyu">
+  <div class="wrap">
+    <div>
+      <h2 class="midashi kei"><span class="ln">新開地の串かつ屋が、</span><span class="ln">カツサンドをつくりました。</span></h2>
+      <div class="honbun">
+        <p>昆布とかつおの出汁に、ウスターソース。<br>
+        毎日つぼに追いダシをして守ってきた、やや甘めの串かつソースです。<br>
+        そのソースに、神戸ポークのカツをくぐらせて、食パンではさみました。<br>
+        ひと口めから、ソースの香りが先に来ます。</p>
+      </div>
+    </div>
+    <figure>
+      <div class="waku r"><img src="c_sauce.jpg" alt="串かつをつぼのソースにくぐらせるところ" width="760" height="756" loading="lazy"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- 3 こだわり -->
+<section class="sec kodawari">
+  <div class="wrap">
+    <ol class="kd-list">
+      <li class="kd">
+        <div class="txt">
+          <div class="kd-no"><span class="ban">一</span><span class="na">ソース</span></div>
+          <h3>つぼの中で、毎日育つソース。</h3>
+          <p>八喜為は、もともと串かつの専門店です。昆布とかつおを同じ割合で引いた出汁にウスターソースを合わせ、毎日つぼに追いダシを足してきました。とんかつ用の濃いソースとは違う、出汁の効いたやや甘めの味。衣にしっかり染みても、重たくなりません。</p>
+        </div>
+        <figure><div class="waku l"><img src="c_age.jpg" alt="油の中で揚がる串かつ" width="760" height="608" loading="lazy"></div></figure>
+      </li>
+      <li class="kd">
+        <div class="txt">
+          <div class="kd-no"><span class="ban">二</span><span class="na">神戸ポーク</span></div>
+          <h3><span class="ln">パンを食べて育った豚を、</span><span class="ln">パンではさむ。</span></h3>
+          <p>肉は、神戸市西区・高尾牧場の神戸ポーク。自社の工場でパンを多めに配合した飼料をつくり、六甲山系の地下水で育てています。脂は軽く、後味がすっきり。厚みのあるカツでも、最後のひと切れまで食べ飽きません。</p>
+        </div>
+        <figure><div class="waku r"><img src="c_buta.jpg" alt="高尾牧場の豚舎の子豚たち" width="900" height="573" loading="lazy"></div></figure>
+      </li>
+      <li class="kd">
+        <div class="txt">
+          <div class="kd-no"><span class="ban">三</span><span class="na">食パン</span></div>
+          <h3>主役を立てる、食パン。</h3>
+          <p>カツとソースを受け止めるのは、しっとりした食パン。トースターで軽く焼くと、表面だけがさくっと香ばしくなります。</p>
+          <span class="chuki chuki-d">※パンのご紹介文は、現在の内容を伺ってから書き直します</span>
+        </div>
+        <figure><div class="waku l"><img src="c_katsu_cut.jpg" alt="カツサンドの断面" width="914" height="524" loading="lazy"></div></figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4 食べ方 -->
+<section class="sec tabekata">
+  <div class="wrap">
+    <h2 class="midashi fuchi"><span class="ln">解凍して、</span><span class="ln">トースターで少しだけ。</span></h2>
+    <ol class="tanzaku-list">
+      <li class="tanzaku"><span class="no">一</span><span class="t tate-m">冷蔵庫でゆっくり自然解凍</span></li>
+      <li class="tanzaku"><span class="no">二</span><span class="t tate-m">トースターで軽く焼く</span></li>
+      <li class="tanzaku"><span class="no">三</span><span class="t tate-m">外はさくっと、中はジューシーに</span></li>
+    </ol>
+    <p class="soegaki">朝は珈琲と。夜はビールと。<br>どちらにも合います。</p>
+  </div>
+</section>
+
+<!-- 5 箱・贈りもの -->
+<section class="sec hako">
+  <div class="wrap">
+    <figure><div class="waku r"><img src="c_katsu_box.jpg" alt="阪急電車の色をイメージしたマルーン色の紙箱" width="764" height="660" loading="lazy"></div></figure>
+    <div>
+      <h2 class="midashi kei"><span class="ln"><span class="maroon">阪急電車の色</span>の箱で、</span><span class="ln">届きます。</span></h2>
+      <p>神戸の人にはおなじみの、あのマルーン色。阪急電車をイメージしたオリジナルの紙箱に入れてお届けします。神戸の手土産に、離れて暮らすご家族に。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 セットの選び方 -->
+<section class="sec shinagaki" id="sets">
+  <div class="wrap">
+    <h2 class="midashi fuchi">何食にしますか。</h2>
+    <p class="soe">すべて送料込み・税込の価格です。</p>
+    <div class="kamoi" aria-hidden="true"></div>
+    <ul class="fuda-list">
+      <li class="mfuda">
+        <div class="na">1食</div>
+        <div class="naka"><div class="ne">1,980<small>円</small></div><div class="atari">1食あたり 1,980円</div>
+        <a class="btn aka" href="https://hakidameman.thebase.in/items/111954380">この内容で注文する</a></div>
+      </li>
+      <li class="mfuda">
+        <div class="na">2食</div>
+        <div class="naka"><div class="ne">2,780<small>円</small></div><div class="atari">1食あたり 1,390円</div>
+        <a class="btn aka" href="https://hakidameman.thebase.in/items/111954987">この内容で注文する</a></div>
+      </li>
+      <li class="mfuda osusume">
+        <span class="hanko">迷ったら、<br>まず3食</span>
+        <div class="na">3食</div>
+        <div class="naka"><div class="ne">3,930<small>円</small></div><div class="atari">1食あたり 1,310円</div>
+        <a class="btn aka" href="https://hakidameman.thebase.in/items/111958996">この内容で注文する</a></div>
+      </li>
+      <li class="mfuda">
+        <div class="na">6食</div>
+        <div class="naka"><div class="ne">6,330<small>円</small></div><div class="atari">1食あたり 1,055円</div>
+        <a class="btn aka" href="https://hakidameman.thebase.in/items/112164666">この内容で注文する</a></div>
+      </li>
+      <li class="mfuda">
+        <div class="na long"><span>3食</span><span>+</span><span>串かつ</span><span>ソース</span><span>1個</span></div>
+        <div class="naka"><div class="ne">4,530<small>円</small></div><div class="atari">1食あたり —</div>
+        <a class="btn aka" href="https://hakidameman.thebase.in/items/112165938">この内容で注文する</a></div>
+      </li>
+    </ul>
+    <p class="hoka"><a href="https://hakidameman.thebase.in/">4食・5食、ソース付きのほかの組み合わせは、ショップでお選びいただけます。</a></p>
+    <div class="oo"><a class="btn" href="https://hakidameman.thebase.in/">ご注文はこちら(BASEショップへ)</a></div>
+  </div>
+</section>
+
+<!-- 7 つくり手 -->
+<section class="sec tsukurite">
+  <div class="wrap">
+    <h2 class="midashi kei"><span class="ln">立ち呑みの串カツ屋から、</span><span class="ln">はじまった店です。</span></h2>
+    <p class="honbun">八喜為のはじまりは、新開地の映画館の脇で先代が開いた立ち呑みの串カツ屋。いまも新開地の商店街で、本店と南店の2軒を営んでいます。店で出してきたソースの味を、そのまま持ち帰れる形にしたのが、このカツサンドです。</p>
+    <div class="mise-list">
+      <figure class="mise">
+        <div class="waku l"><span class="label">新開地本店</span><img src="c_honten.jpg" alt="新開地本店の外観。とっくりの看板と暖簾" width="700" height="700" loading="lazy"></div>
+        <figcaption><b>新開地本店</b>神戸市兵庫区新開地3-3-17-101</figcaption>
+      </figure>
+      <figure class="mise">
+        <div class="waku r"><span class="label">新開地南店</span><img src="c_minami.jpg" alt="新開地南店の外観。木の看板" width="700" height="710" loading="lazy"></div>
+        <figcaption><b>NewStyle居酒屋 新開地南店</b>神戸市兵庫区新開地6-1-5-105</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 8 よくあるご質問 -->
+<section class="sec faq">
+  <div class="wrap">
+    <h2 class="midashi kei">よくあるご質問</h2>
+    <dl>
+      <div class="qa"><dt><span class="q">Q</span>いつ届きますか。</dt><dd><span class="a">A</span><span>ご注文から5日以内に発送します。</span></dd></div>
+      <div class="qa"><dt><span class="q">Q</span>送料はかかりますか。</dt><dd><span class="a">A</span><span>すべて送料込みの価格です。</span></dd></div>
+      <div class="qa"><dt><span class="q">Q</span>支払い方法は。</dt><dd><span class="a">A</span><span>クレジットカードでお支払いいただけます。</span></dd></div>
+      <div class="qa"><dt><span class="q">Q</span>食べ方は。</dt><dd><span class="a">A</span><span>冷蔵庫で自然解凍し、トースターで軽く焼いてお召し上がりください。</span></dd></div>
+      <div class="qa"><dt><span class="q">Q</span>賞味期限・内容量・原材料は。</dt><dd><span class="a">A</span><span class="chuki" style="margin-top:0">※ここに賞味期限・内容量・原材料・アレルギー・保存方法を載せます。数字を伺ってから記載します</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 9 締め -->
+<section class="shime">
+  <div class="mokume" aria-hidden="true"></div>
+  <div class="in">
+    <h2 class="fuchi"><span class="ln" style="display:inline-block">新開地の味を、</span><span class="ln" style="display:inline-block">ご自宅で。</span></h2>
+    <a class="btn" href="https://hakidameman.thebase.in/">ご注文はこちら(BASEショップへ)</a>
+  </div>
+</section>
+<footer class="ft">
+  <img src="c_logo.jpg" alt="八喜為" width="348" height="274" loading="lazy">
+  <b>有限会社 八喜為</b>
+  <span class="chuki chuki-d">このページはご提案用の見本です</span>
+</footer>
+
+<!-- スマホの固定注文帯 -->
+<div class="kotei">
+  <div class="k"><b>1食 1,980円</b>から・送料込み</div>
+  <a href="#sets">注文する</a>
+</div>
+
+</body>
+</html>
